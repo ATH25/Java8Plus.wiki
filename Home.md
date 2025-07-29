@@ -2,7 +2,6 @@
 
 Welcome to the **Java8Plus Wiki**, a hands-on guide to exploring modern Java features introduced from Java 7 through Java 21 and beyond. This project contains example-driven explorations of language enhancements, concurrency improvements, pattern matching, records, and more.
 
-> 🔍 Each topic below links to actual code exercises in the repository.
 
 ---
 
