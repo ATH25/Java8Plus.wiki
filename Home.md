@@ -1,128 +1,100 @@
-# 📘 Java8Plus – Modern Java Features with Hands-On Examples
+# Java8Plus – A Journey Through Modern Java
 
-Welcome to the **Java8Plus** learning repository!  
-This project is a curated set of runnable, modular Java examples that showcase features from **Java 7 through Java 21+**. Whether you're brushing up on fundamentals or diving into cutting-edge capabilities like **Virtual Threads** or **Sequenced Collections**, this repo has you covered.
-
----
-
-## 🔗 Topics Covered
-
-### ✅ Core Java Concepts
-- Anonymous Inner Classes
-- `Consumer<T>` Interface and Lambda Usage
-- Console Color Formatting
-- Printf Formatting Cheat Sheet
-
-### ✅ Java 7
-- Try-With-Resources
-- Multicatch Exception Handling
-- Diamond Operator
-
-### ✅ Java 8
-- Lambda Expressions
-- Built-in Functional Interfaces  
-  (`Predicate`, `Consumer`, `Supplier`, `BiFunction`)
-- Method References
-- Optionals: Basic, Advanced, and `orElse*` variations
-- Stream API: Basics to Advanced, Parallel Streams
-- Collectors: `toList`, Grouping, Mapping, Counting
-- Date & Time API (java.time)
-- Default & Static Methods in Interfaces
-
-### ✅ Java 9–11
-- JShell
-- Java Platform Module System (JPMS)
-- New HttpClient API (sync & async)
-
-### ✅ Java 14–21+
-- Records
-- Pattern Matching (`instanceof`, `switch`)
-- Switch Expressions
-- Sealed Classes
-- Text Blocks
-- Virtual Threads
-- Sequenced Collections  
-  (`SequencedCollection`, `SequencedSet`, `SequencedMap`)
-- Java Flight Recorder (JFR)
-- Simple Web Server
+Welcome to **Java8Plus**, a curated project to explore and demonstrate modern Java features introduced from Java 7 through Java 21+. Each example is a runnable, focused class file designed to help understand new syntax, APIs, concurrency improvements, and functional programming paradigms.
 
 ---
 
-## 📂 Example Categories
+## 🔍 What You'll Find Here
 
-### 🔸 General Utilities
-- `AnonymousInnerClassExample.java`
-- `ConsumerExample.java`
-- `ColorExample.java`
-- `PrintfCheatSheet.java`
-
-### 🔸 Concurrency
-- `CompletableFutureBasicsExample.java`
-- `CompletableFutureMoreFeatures.java`
-- `ThreadJoinAndStatusDemo.java`
-- `VirtualThreadsDemo.java`
-
-### 🔸 Date & Time
-- `DateTimeBasicsExample.java`
-
-### 🔸 Interfaces
-- `DefaultStaticMethodsExample.java`
-
-### 🔸 Lambda & Functional Interfaces
-- `LambdaExample.java`
-- `LambdaWithParameterExample.java`
-- `LambdaWithMultipleParametersExample.java`
-- `BiFunctionExample.java`
-- `PredicateExample.java`
-- `ConsumerAndThenExample.java`
-- `SupplierExample.java`
-
-### 🔸 Method References
-- `MethodReferenceExample.java`
-
-### 🔸 Optionals
-- `OptionalBasicExample.java`
-- `OptionalAdvancedExample.java`
-- `OptionalOrElseGetOrElseThrowExample.java`
-
-### 🔸 Streams & Collectors
-- `StreamBasicsExampleV1` to `V5`
-- `StreamAdvancedSortingExample.java`
-- `StreamParallelExample.java`
-- `StreamDistinctLimitSkipExample.java`
-- `StreamCountFindMatchExample.java`
-- `StreamBasicsPrintNamesAlpha.java`
-- `StreamCollectToListExample.java`
-- `CollectorsBasicsExample.java`
-- `CollectorsAdvancedExample.java`
-
-### 🔸 Modern Java (14+)
-- `RecordExample.java`
-- `PatternMatchingSwitchEnumDemo.java`
-- `PatternMatchingSwitchClassicDemo.java`
-- `PatternMatchingSwitchNestedDemo.java`
-- `SealedClassExample.java`
-- `TextBlockExample.java`
-- `SequencedCollectionDemo.java`
-- `SequencedMapExample.java`
-- `SequencedSetExample.java`
-- `SimpleWebServerDemo.java`
+- ✅ Clear and concise **examples** of Java features  
+- 🎯 Focused topics grouped by language version and theme  
+- 💡 Real-world **scenarios** and performance considerations  
+- 📘 Clean documentation and Javadoc where appropriate  
 
 ---
 
-## 📊 Tools & Utilities
+## 📚 Topics Covered
 
-- ✅ How to run examples from terminal
-- ✅ Java Flight Recorder (JFR) integration
-- ✅ JavaDoc generation and best practices
+### 🚀 Java 7–8 Core Additions
+- Try-With-Resources  
+- Multi-Catch Exception Handling  
+- NIO.2 (File and Directory APIs)  
+- Collection Factory Methods  
+- Default and Static Methods in Interfaces  
+- Anonymous Inner Classes  
+- Functional Interfaces and Lambdas  
+- Method References  
+- Optionals  
+
+### 🌊 Streams and Collectors
+- Stream Basics (multiple versions)  
+- Filtering, Mapping, Sorting  
+- Collectors: Grouping, Counting, ToList, etc.  
+- Parallel Streams and Performance  
+
+### 🔄 Concurrency
+- CompletableFuture Basics and Advanced Usage  
+- Virtual Threads (Java 21)  
+- Thread Join & Status  
+- Fork/Join Framework  
+
+### 📅 Date & Time
+- Java Time API (DateTimeBasicsExample)  
+
+### 🧪 Pattern Matching
+- Instanceof Pattern Matching  
+- Pattern Matching for switch (Classic, Nested, Enum)  
+
+### 📦 Records and Sealed Classes
+- Simple and Advanced Record Examples  
+- Sealed Classes with Permits and Final Subtypes  
+- Record Patterns (Java 21 Preview)  
+
+### 🔁 Switch Enhancements
+- Switch Expressions  
+- Strings in switch  
+
+### 🌐 HTTP and Server APIs
+- HttpClient (Java 11)  
+- Simple Web Server (Java 18+)  
+
+### 📂 Files and I/O
+- NIO.2 File and Directory Walk  
+- CountFiles example  
+- Printf formatting and utilities  
+
+### 🔡 String and var Features
+- String method enhancements  
+- var in lambda and local declarations  
+- Text Blocks  
+
+### 🧵 Threads and Virtual Threads
+- Traditional Threads vs. Virtual Threads  
+- Thread comparison and status tracking  
+
+### 🧰 Utility Features
+- Private Interface Methods (Java 9)  
+- Java Flight Recorder (JFR) with recording demo  
+
+### 📜 Sequenced Collections (Java 21)
+- SequencedCollectionDemo  
+- SequencedSetExample  
+- SequencedMapExample  
 
 ---
 
-## 📌 Notes
+## 📁 Additional Examples
 
-- ✅ All examples are small, focused, and independently executable.
-- ✅ The code avoids frameworks to keep things minimal and educational.
-- ✅ Built and tested using Java 21.
-- ✅ Includes support for JPMS (`module-info.java` in `app` and `greetings`).
+Some examples are not grouped under specific language versions but demonstrate important concepts:
+
+- `PrintfCheatSheet.java` – Common `System.out.printf` usages  
+- `ColorExample.java` – Working with colors  
+- `ConsumerExample.java` – Lambda and functional interface basics  
+- `TestFields.java`, `Example.java` – Miscellaneous experiments  
+- `TemperatureConverter.java` – Input/output & conditionals  
 
 ---
+
+## 🛣️ What’s Next?
+
+Check out the **Upcoming Topics** page for future explorations like Panama, advanced Loom APIs, or new JVM features.
