@@ -1,59 +1,128 @@
-# Java Features – A Hands-on Exploration (Java 7 to Java 21+)
+# 📘 Java8Plus – Modern Java Features with Hands-On Examples
 
-Welcome to the **Java8Plus Wiki**, a hands-on guide to exploring modern Java features introduced from Java 7 through Java 21 and beyond. This project contains example-driven explorations of language enhancements, concurrency improvements, pattern matching, records, and more.
-
+Welcome to the **Java8Plus** learning repository!  
+This project is a curated set of runnable, modular Java examples that showcase features from **Java 7 through Java 21+**. Whether you're brushing up on fundamentals or diving into cutting-edge capabilities like **Virtual Threads** or **Sequenced Collections**, this repo has you covered.
 
 ---
 
-## 📘 Topics Covered
+## 🔗 Topics Covered
 
-### Java 7+
-- Try-with-resources
-- Multi-catch Blocks
+### ✅ Core Java Concepts
+- Anonymous Inner Classes
+- `Consumer<T>` Interface and Lambda Usage
+- Console Color Formatting
+- Printf Formatting Cheat Sheet
+
+### ✅ Java 7
+- Try-With-Resources
+- Multicatch Exception Handling
 - Diamond Operator
-- `List.of`, `Set.of`, `Map.of` (Immutable Collections)
 
-### Java 8
+### ✅ Java 8
 - Lambda Expressions
-- Streams API
-- Optional
+- Built-in Functional Interfaces  
+  (`Predicate`, `Consumer`, `Supplier`, `BiFunction`)
 - Method References
-- Functional Interfaces
+- Optionals: Basic, Advanced, and `orElse*` variations
+- Stream API: Basics to Advanced, Parallel Streams
+- Collectors: `toList`, Grouping, Mapping, Counting
+- Date & Time API (java.time)
+- Default & Static Methods in Interfaces
 
-### Java 9
-- JShell (REPL)
-- JPMS (Java Platform Module System)
+### ✅ Java 9–11
+- JShell
+- Java Platform Module System (JPMS)
+- New HttpClient API (sync & async)
 
-### Java 10-13
-- `var` for local variables
-- Text Blocks
-
-### Java 14
+### ✅ Java 14–21+
+- Records
+- Pattern Matching (`instanceof`, `switch`)
 - Switch Expressions
-
-### Java 16
-- Records and Record Patterns
-- Pattern Matching for `instanceof`
-
-### Java 17
 - Sealed Classes
-- Pattern Matching for `switch`
-
-### Java 21
-- Pattern Matching Enhancements
-  - Classic `switch`
-  - Enum-based `switch`
-  - Nested pattern matching
+- Text Blocks
 - Virtual Threads
-- Sequenced Collections
-  - `SequencedCollection`
-  - `SequencedSet`
-  - `SequencedMap`
-- Simple Web Server (for local static content hosting)
+- Sequenced Collections  
+  (`SequencedCollection`, `SequencedSet`, `SequencedMap`)
 - Java Flight Recorder (JFR)
+- Simple Web Server
 
 ---
 
-## 📂 Folder Structure
+## 📂 Example Categories
 
-Each Java version or topic area has its own package in the `src/modernfeatures/` directory:
+### 🔸 General Utilities
+- `AnonymousInnerClassExample.java`
+- `ConsumerExample.java`
+- `ColorExample.java`
+- `PrintfCheatSheet.java`
+
+### 🔸 Concurrency
+- `CompletableFutureBasicsExample.java`
+- `CompletableFutureMoreFeatures.java`
+- `ThreadJoinAndStatusDemo.java`
+- `VirtualThreadsDemo.java`
+
+### 🔸 Date & Time
+- `DateTimeBasicsExample.java`
+
+### 🔸 Interfaces
+- `DefaultStaticMethodsExample.java`
+
+### 🔸 Lambda & Functional Interfaces
+- `LambdaExample.java`
+- `LambdaWithParameterExample.java`
+- `LambdaWithMultipleParametersExample.java`
+- `BiFunctionExample.java`
+- `PredicateExample.java`
+- `ConsumerAndThenExample.java`
+- `SupplierExample.java`
+
+### 🔸 Method References
+- `MethodReferenceExample.java`
+
+### 🔸 Optionals
+- `OptionalBasicExample.java`
+- `OptionalAdvancedExample.java`
+- `OptionalOrElseGetOrElseThrowExample.java`
+
+### 🔸 Streams & Collectors
+- `StreamBasicsExampleV1` to `V5`
+- `StreamAdvancedSortingExample.java`
+- `StreamParallelExample.java`
+- `StreamDistinctLimitSkipExample.java`
+- `StreamCountFindMatchExample.java`
+- `StreamBasicsPrintNamesAlpha.java`
+- `StreamCollectToListExample.java`
+- `CollectorsBasicsExample.java`
+- `CollectorsAdvancedExample.java`
+
+### 🔸 Modern Java (14+)
+- `RecordExample.java`
+- `PatternMatchingSwitchEnumDemo.java`
+- `PatternMatchingSwitchClassicDemo.java`
+- `PatternMatchingSwitchNestedDemo.java`
+- `SealedClassExample.java`
+- `TextBlockExample.java`
+- `SequencedCollectionDemo.java`
+- `SequencedMapExample.java`
+- `SequencedSetExample.java`
+- `SimpleWebServerDemo.java`
+
+---
+
+## 📊 Tools & Utilities
+
+- ✅ How to run examples from terminal
+- ✅ Java Flight Recorder (JFR) integration
+- ✅ JavaDoc generation and best practices
+
+---
+
+## 📌 Notes
+
+- ✅ All examples are small, focused, and independently executable.
+- ✅ The code avoids frameworks to keep things minimal and educational.
+- ✅ Built and tested using Java 21.
+- ✅ Includes support for JPMS (`module-info.java` in `app` and `greetings`).
+
+---
