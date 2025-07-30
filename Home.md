@@ -95,3 +95,8 @@ Some examples are not grouped under specific language versions but demonstrate i
 
 ---
 
+## JavaDocs for Java8Plus
+
+- [Core Java8Plus JavaDocs](https://ath25.github.io/java8plus-docs/docs/index.html)
+- [App Module JavaDocs](https://ath25.github.io/java8plus-docs/app/docs/index.html)
+- [Greetings Module JavaDocs](https://ath25.github.io/java8plus-docs/greetings/docs/index.html)
