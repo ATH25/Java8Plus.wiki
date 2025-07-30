@@ -97,7 +97,7 @@ Some examples are not grouped under specific language versions but demonstrate i
 
 <h2>JavaDoc Home</h2>
 <ul>
-  <li><a href="index.html">Java8Plus (Main)</a></li>
+  <li><a href="docs/index.html">Java8Plus (Main)</a></li>
   <li><a href="../greetings/docs/index.html">Greetings Module</a></li>
   <li><a href="../app/docs/index.html">App Module</a></li>
 </ul>
