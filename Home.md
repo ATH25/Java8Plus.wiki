@@ -95,6 +95,3 @@ Some examples are not grouped under specific language versions but demonstrate i
 
 ---
 
-## 🛣️ What’s Next?
-
-Check out the **Upcoming Topics** page for future explorations like Panama, advanced Loom APIs, or new JVM features.
